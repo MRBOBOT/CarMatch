@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CarMatch™ — Encuentra el auto perfecto para ti</title>
+  <meta name="description" content="CarMatch™ es la plataforma más segura y transparente para comprar o vender autos con verificación documental y privacidad total." />
+  <link rel="icon" href="https://upload.wikimedia.org/wikipedia/commons/7/7e/Car_icon.svg" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body {
+      background: linear-gradient(135deg, #0c0f13, #1a1f29);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      text-align: center;
+      padding: 2rem;
+    }
+    h1 {
+      font-size: 2.8rem;
+      margin-bottom: 1rem;
+      color: #00b4d8;
+    }
+    h2 {
+      font-weight: 400;
+      color: #ccc;
+      margin-bottom: 1.5rem;
+    }
+    p {
+      max-width: 700px;
+      line-height: 1.6;
+      margin-bottom: 1rem;
+    }
+    a {
+      color: #00b4d8;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    footer {
+      margin-top: 3rem;
+      font-size: 0.9rem;
+      color: #888;
+    }
+    .btn {
+      display: inline-block;
+      background: #00b4d8;
+      color: #fff;
+      padding: 0.8rem 1.5rem;
+      border-radius: 30px;
+      text-decoration: none;
+      margin-top: 1rem;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background: #0077b6;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>CarMatch™</h1>
+  <h2>Encuentra el auto perfecto para ti</h2>
+
+  <p>
+    🚗 <strong>Compra y vende autos</strong> de manera segura, rápida y sin intermediarios.  
+    <br>📄 Con verificación documental garantizada.  
+    <br>🔒 Privacidad total para compradores y vendedores.  
+    <br><br>
+    CarMatch™ conecta personas reales con vehículos reales, asegurando confianza, transparencia y legalidad en cada trato.
+  </p>
+
+  <a href="mailto:soporte@carmatch.com" class="btn">Contáctanos</a>
+
+  <footer>
+    <p>© 2025 CarMatch™ — Todos los derechos reservados.</p>
+    <p>Operando en Estados Unidos, Centroamérica y Europa.</p>
+  </footer>
+
+</body>diff
+</html>
+
